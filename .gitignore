@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Large datasets
+data/*.csv
+data/*.zip
+data/*.parquet
+data/*.xlsx
+
+# Jupyter/Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
